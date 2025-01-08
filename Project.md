@@ -1,5 +1,4 @@
 > ⚠️ **Warning!**: The recommended way to visualize this documentation is trough the [Deployed Page](https://samthinkgit.github.io/Mecatronica-2024-2025/) or by launching your own deploy with `python -m http.server` at the root of the repository.
-
 # Designing Eva from Wall-E for a Mechatronics Project 🛠️
 
 ## Introduction
@@ -25,7 +24,7 @@ The head's profile is drawn as a 2D cross-section of the shape that will be revo
    - Ensure the lines and arcs form a closed shape.
 
 <div align="center">
-    <img class="logo" src="../media/project/drawing.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/drawing.png?raw=true" alt="image" width="40%">
 </div>
 
 > FreeCad File: `Drafts/HeadSketch`
@@ -41,7 +40,7 @@ The head's profile is drawn as a 2D cross-section of the shape that will be revo
    - Choose **360 degrees** for the full revolution.
 
 <div align="center">
-    <img class="logo" src="../media/project/head.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/head.png?raw=true" alt="image" width="40%">
 </div>
 
 > FreeCad File: `Drafts/Revolve`
@@ -51,7 +50,7 @@ The head's profile is drawn as a 2D cross-section of the shape that will be revo
 The 2D sketch is now a 3D solid representing Eva's head.
 
 <div align="center">
-    <img class="logo" src="../media/project/head.gif" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/head.gif?raw=true" alt="image" width="40%">
 </div>
 
 # Modeling Eva's Body in FreeCAD 🛠️
@@ -67,7 +66,7 @@ This section explains the process of designing Eva's body, starting with a spher
    - Adjust the sphere's radius to roughly match the initial size of Eva's body.
 
 <div align="center">
-    <img class="logo" src="../media/project/body-sphere.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body-sphere.png?raw=true" alt="image" width="30%">
 </div>
 
 > FreeCad File: `Drafts/Sphere`
@@ -81,7 +80,7 @@ This section explains the process of designing Eva's body, starting with a spher
    - Ensure it represents the main volume of the body.
 
 <div align="center">
-    <img class="logo" src="../media/project/body-base.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body-base.png?raw=true" alt="image" width="30%">
 </div>
 
 > FreeCad File: `Non-Sized-Parts/.../EvaBody/Body/Sphere001`
@@ -96,7 +95,7 @@ This section explains the process of designing Eva's body, starting with a spher
    - Use the **Boolean Difference Tool** to subtract the smaller ovoid from the larger one.
 
 <div align="center">
-    <img class="logo" src="../media/project/body-neck.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body-neck.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 3: Shaping the Body ✂️
@@ -111,7 +110,7 @@ This section explains the process of designing Eva's body, starting with a spher
    - Use the **Boolean Difference Tool** to cut the arm sockets out of the body.
 
 <div align="center">
-    <img class="logo" src="../media/project/body-plane-cut.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body-plane-cut.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 4: Refining the Model ✨
@@ -122,7 +121,7 @@ This section explains the process of designing Eva's body, starting with a spher
    - Ensure all operations were performed correctly and the resulting body is symmetrical and smooth.
 
 <div align="center">
-    <img class="logo" src="../media/project/body-shape.gif" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body-shape.gif?raw=true" alt="image" width="30%">
 </div>
 
 ## Construction Tree Breakdown 🌳
@@ -161,7 +160,7 @@ This section details the creation of Eva’s arms and the neck bridge structure 
    - Position it on the opposite side of the body.
 
 <div align="center">
-    <img class="logo" src="../media/project/arms.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/arms.png?raw=true" alt="image" width="30%">
 </div>
 
 
@@ -177,7 +176,7 @@ This section details the creation of Eva’s arms and the neck bridge structure 
    - Position the block so it aligns with the neck opening created in the body.
 
 <div align="center">
-    <img class="logo" src="../media/project/arms_and_neck.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/arms_and_neck.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 3: Assembling the Components 🧩
@@ -190,7 +189,7 @@ This section details the creation of Eva’s arms and the neck bridge structure 
    - Ensure it is centered and securely attached.
 
 <div align="center">
-    <img class="logo" src="../media/project/chest.gif" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/chest.gif?raw=true" alt="image" width="30%">
 </div>
 
 The arms and neck bridge provide the structure for Eva’s movement and connection between the head and body.
@@ -213,7 +212,7 @@ This section details the steps to add a cylindrical base to Eva, hollow out the 
    - Use the **Fillet Tool** on the cylinder's top edge to create a smooth transition to the body.
 
 <div align="center">
-    <img class="logo" src="../media/project/body_with_base.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/body_with_base.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 2: Hollowing the Object and Opening the Base
@@ -227,7 +226,7 @@ This section details the steps to add a cylindrical base to Eva, hollow out the 
    - Perform a **Boolean Cut** to create a clean, circular opening at the base.
 
 <div align="center">
-    <img class="logo" src="../media/project/hollowed_eva.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/hollowed_eva.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 3: Designing the Base and FPGA Fixations
@@ -244,7 +243,7 @@ This section details the steps to add a cylindrical base to Eva, hollow out the 
    - Ensure proper alignment with the imported FPGA model.
 
 <div align="center">
-    <img class="logo" src="../media/project/fpga-base.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/fpga-base.png?raw=true" alt="image" width="30%">
 </div>
 
 ---
@@ -262,7 +261,7 @@ This section outlines the final steps in completing Eva's assembly, incorporatin
   - Position the servo within the neck structure to enable rotational movement for the head.
 
 <div align="center">
-    <img class="logo" src="../media/project/servo.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/servo.png?raw=true" alt="image" width="30%">
 </div>
 
 ### 1.2 Installing the OLED Screen:
@@ -273,7 +272,7 @@ This section outlines the final steps in completing Eva's assembly, incorporatin
   - Adjust the screen’s depth so it sits flush with the body’s outer surface.
 
 <div align="center">
-    <img class="logo" src="../media/project/oled.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/oled.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 2: Finalizing External Features 🤖
@@ -284,7 +283,7 @@ This section outlines the final steps in completing Eva's assembly, incorporatin
   - Use the **Boolean Union Tool** to merge the bridge and head components.
 
 <div align="center">
-    <img class="logo" src="../media/project/bridge.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/bridge.png?raw=true" alt="image" width="30%">
 </div>
 
 ### 2.2 Attaching the Arms:
@@ -313,13 +312,13 @@ This section outlines the final steps in completing Eva's assembly, incorporatin
 Eva's assembly is now complete, integrating all internal and external components for a fully functional design. The model is ready for export or further mechanical testing.
 
 <div align="center">
-    <img class="logo" src="../media/project/eva-linedraw.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/eva-linedraw.png?raw=true" alt="image" width="30%">
 </div>
 
 <div align="center">
-    <img class="logo" src="../media/project/eva.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/eva.png?raw=true" alt="image" width="30%">
 </div>
 
 <div align="center">
-    <img class="logo" src="../media/project/eva-raytracing.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/project/eva-raytracing.png?raw=true" alt="image" width="30%">
 </div>
