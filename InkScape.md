@@ -36,14 +36,14 @@ After creating the circle, I explored how to preview and edit SVGs in real-time.
    - Any changes saved in the editor are instantly reflected in the browser, enabling a professional editing workflow that feels almost seamless.
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/live-circle.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/live-circle.gif" alt="image" width="60%">
 </div>
 
 ### Error Debugging Feature 🚨
 One unexpected benefit of this method is real-time syntax error detection. For example, if there is a typo in the SVG syntax, the browser immediately highlights the issue and even pinpoints its location. This can be a lifesaver during complex designs, as it eliminates the need for repetitive trial-and-error debugging. Here's an example of the error screen:
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/error.png" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/error.png?raw=true" alt="image" width="60%">
 </div>
 
 Another advantage is that this method encourages experimentation. I found myself making small adjustments to attributes like `cx`, `cy`, or colors and seeing the results instantly, which enhanced my understanding of how different parameters interact.
@@ -95,7 +95,7 @@ The Rectangle Tool is versatile for creating shapes of varying dimensions. It al
 Below is a demonstration of how to create your first square:
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-square.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-square.gif" alt="image" width="60%">
 </div>
 
 This exercise helped me understand how to manipulate basic shapes and prepare for more complex designs.
@@ -120,7 +120,7 @@ Building on the basics, I designed my first professional drawing: a robot. This 
 By carefully placing these elements and experimenting with colors, I created a pixel-art-style robot. The final result is shown below:
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-robot.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-robot.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -143,7 +143,7 @@ With the robot completed, I explored tools like **Duplication**, **Translation**
 These techniques resulted in a dynamic scene, as shown below:
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-robot-group.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-robot-group.gif" alt="image" width="60%">
 </div>
 
 ### Reflection:
@@ -165,7 +165,7 @@ With the foundational design completed, I refined the robot using advanced tools
 These refinements transformed the robot into a more detailed and professional-looking design. The result is displayed below:
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-robot-cute.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-robot-cute.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -243,7 +243,7 @@ The design effectively captures the essence of the retro Pac-Man game, utilizing
 
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-pacman.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-pacman.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -317,7 +317,7 @@ The final result is a visually appealing representation of the sinusoidal functi
 
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-sin.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-sin.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -378,7 +378,7 @@ To give the 2D board a realistic 3D appearance:
 The result is a 2D Catan board transformed into a dynamic 3D simulation, demonstrating the versatility of basic tools combined with perspective adjustments.
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-catan.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-catan.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -465,7 +465,7 @@ Light splashes enhance the ambiance by simulating reflected light on the wall.
 The final result combines vibrant colors, glowing effects, and a realistic textured background to create an immersive neon sign design.
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-leds.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-leds.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -530,7 +530,7 @@ This image replicates a classic "Mario Royale" scene using constructive geometry
 The final result is a vibrant and nostalgic Mario Royale scene, showcasing the power of constructive geometry in recreating classic pixel-art styles.
 
 <div align="center">
-    <img class="logo" src="../media/inkscape/ink-mario.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/inkscape/ink-mario.gif" alt="image" width="60%">
 </div>
 
 ---
