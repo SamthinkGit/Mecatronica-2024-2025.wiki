@@ -7,7 +7,7 @@ This project aimed to replicate the "Gatortitas" plushie using FreeCAD. The desi
 The original photography of the plushie is the following:
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gatortitas.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gatortitas.png?raw=true" alt="image" width="40%">
 </div>
 
 
@@ -28,7 +28,7 @@ The three pancake layers were modeled using **cylinders** with rounded edges to 
    - Position these rings and color them a darker brown for realism.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gatortitas-c1.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gatortitas-c1.png?raw=true" alt="image" width="40%">
 </div>
 
 ## Step 2: Modeling the Ears 🐱
@@ -45,7 +45,7 @@ The plushie's ears were modeled using a **cone** cut with a cube to shape the ba
    - Duplicate the ear and mirror it using the **Placement Tool** to position it symmetrically on the other side.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gatortitas-c2.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gatortitas-c2.png?raw=true" alt="image" width="40%">
 </div>
 
 ## Step 3: Adding the Facial Features
@@ -63,7 +63,7 @@ The plushie's face includes eyes, a mouth, and a nose, modeled using cylinders a
    - Use a small circle from the **Sketcher Workbench** or a tiny cylinder to create the nose and align it between the eyes and mouth.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gatortitas-c3.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gatortitas-c3.png?raw=true" alt="image" width="40%">
 </div>
 
 
@@ -81,7 +81,7 @@ The plushie's face includes eyes, a mouth, and a nose, modeled using cylinders a
 The final model successfully replicates the "Gatortitas" plushie, showcasing the power of constructive geometry and FreeCAD’s modeling tools.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/freecad-gato.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/freecad-gato.gif" alt="image" width="60%">
 </div>
 
 ---
@@ -92,7 +92,7 @@ The final model successfully replicates the "Gatortitas" plushie, showcasing the
 This project recreates the intricate figures from the movie *Gladiator*'s iconic armor, transformed into a mural for 3D printing. The design combines a custom-made wall created in Inkscape, STL models representing the armor figures, and FreeCAD for assembly. Finally, the mural was prepared for printing using CuraMaker.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gladiator.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gladiator.png?raw=true" alt="image" width="30%">
 </div>
 
 
@@ -122,7 +122,7 @@ This project recreates the intricate figures from the movie *Gladiator*'s iconic
    - Place the models on top of the extruded wall, aligning them carefully to create a cohesive design.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gladiator-c1.png" alt="image" width="30%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gladiator-c1.png?raw=true" alt="image" width="30%">
 </div>
 
 ## Step 3: Preparing the Mural for Printing 🖨️
@@ -148,7 +148,7 @@ This project recreates the intricate figures from the movie *Gladiator*'s iconic
    - Optionally, paint the mural for added visual effect.
 
 <div align="center">
-    <img class="logo" src="../media/freecad/cura-gladiator.gif" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/cura-gladiator.gif" alt="image" width="60%">
 </div>
 
 ### Summary of Tools and Techniques:
@@ -164,7 +164,7 @@ This project recreates the intricate figures from the movie *Gladiator*'s iconic
 The result is a stunning 3D-printed mural that combines artistic elements from *Gladiator* with the precision of CAD and 3D printing tools. 
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gladiator-result.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gladiator-result.png?raw=true" alt="image" width="40%">
 </div>
 
 ---
@@ -230,5 +230,5 @@ The resulting TechDraw documentation ensures "Gatortitas" is accurately represen
 
 
 <div align="center">
-    <img class="logo" src="../media/freecad/gatortitas-measures.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/freecad/gatortitas-measures.png?raw=true" alt="image" width="40%">
 </div>
