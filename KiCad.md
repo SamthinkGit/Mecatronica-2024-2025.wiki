@@ -28,7 +28,7 @@ This project demonstrates the process of designing a basic LED circuit in KiCad,
    - Use the **Annotate Schematic** tool to assign unique identifiers to each component.
 
 <div align="center">
-    <img class="logo" src="../media/kicad/kc-schematics.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/kicad/kc-schematics.png?raw=true" alt="image" width="40%">
 </div>
 
 ## Step 2: PCB Layout 🛠️
@@ -48,7 +48,7 @@ This project demonstrates the process of designing a basic LED circuit in KiCad,
    - Ensure that traces for signals and ground are properly routed.
 
 <div align="center">
-    <img class="logo" src="../media/kicad/kc-pcb.png" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/kicad/kc-pcb.png?raw=true" alt="image" width="40%">
 </div>
 
 ## Step 3: 3D Visualization 🌐
@@ -61,8 +61,9 @@ This project demonstrates the process of designing a basic LED circuit in KiCad,
    - Ensure that the models align with the footprints on the PCB.
 
 <div align="center">
-    <img class="logo" src="../media/kicad/kc-3d.gif" alt="image" width="40%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/media/kicad/kc-3d.gif?raw=true" alt="image" width="40%">
 </div>
 
 The process described resulted in the schematic, PCB layout, and 3D model shown in the images, providing a complete design ready for manufacturing.
+
 
