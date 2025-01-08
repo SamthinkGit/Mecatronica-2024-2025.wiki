@@ -1,7 +1,7 @@
 # <div align="center">Mechatronics 2024🚀</div>
 
 <div align="center">
-  <img src="../media/landing-gif.gif" alt="Mechatronics Gif" width="350">
+  <img src="https://i.pinimg.com/originals/f7/11/51/f711514539a2414bc7fca48676e19efc.gif" alt="Mechatronics Gif" width="350">
 
 |       |                                                                                                                                                                        |
 | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,3 +52,4 @@ Feel free to explore and reuse the script, but we kindly ask that you credit the
 ### Explore and enjoy!
 
 Finally, we invite you to explore this repository and use it however you like. We hope you find the shared information helpful!
+
