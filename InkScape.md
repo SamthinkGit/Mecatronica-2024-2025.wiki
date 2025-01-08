@@ -67,7 +67,7 @@ Building upon the initial example, I experimented with creating various shapes u
 To consolidate these skills, I designed a composite SVG combining all these elements into a cohesive design. This exercise was a significant milestone as it allowed me to apply everything I learned in a single project:
 
 <div align="center">
-    <img class="logo" src="../lab/inkscape/figures.svg" alt="image" width="60%">
+    <img class="logo" src="https://github.com/SamthinkGit/Mecatronica-2024-2025/blob/main/lab/inkscape/figures.svg" alt="image" width="60%">
 </div>
 
 ### Reflection
